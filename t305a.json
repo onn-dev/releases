@@ -1,0 +1,18 @@
+[
+    {
+        "datetime": 1798252129,
+        "type": "unofficial",
+        "version": "24.0",
+        "files": [
+            {
+                "filename": "lineage-24.0-20261226-UNOFFICIAL-t305a.zip",
+                "url": "https://github.com/onn-dev/releases/releases/download/t305a-24.0-20261226/lineage-24.0-20261226-UNOFFICIAL-t305a.zip",
+                "sha256": "4444b57ae590f424affb1c863f57d40c0e3b758787ca9a0ea2a69f49331dcd88",
+                "size": 996666624,
+                "os_patch_level": "2026-12-01",
+                "os_sdk_level": 37,
+                "ota_property_files": "payload_metadata.bin:4820:113112,payload.bin:4820:996658583,payload_properties.txt:996663461:155,apex_info.pb:2186:1402,care_map.pb:3635:1138,metadata:69:687,metadata.pb:824:1314"
+            }
+        ]
+    }
+]
